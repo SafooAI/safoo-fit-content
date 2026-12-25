@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-24",
+  "events": [
+    {
+      "id": "rm27",
+      "city": "riyadh",
+      "type": "run",
+      "ar": "ماراثون الرياض 2027",
+      "en": "Riyadh Marathon 2027",
+      "y": 2027,
+      "m": 2,
+      "d": 6,
+      "dateAr": "السبت 6 فبراير 2027",
+      "dateEn": "Saturday, Feb 6, 2027",
+      "placeAr": "The Venue بجوار Kingdom Arena",
+      "placeEn": "The Venue, next to Kingdom Arena",
+      "regAr": "حتى 31 يناير 2027",
+      "regEn": "Until Jan 31, 2027",
+      "distAr": "5 كم، 10 كم، 21.1 كم، 42.2 كم",
+      "distEn": "5 km, 10 km, 21.1 km, 42.2 km",
+      "srcAr": "الاتحاد السعودي للرياضة للجميع",
+      "srcEn": "Saudi Sports for All Federation",
+      "url": "https://sportsforall.com.sa"
+    }
+  ]
+}
